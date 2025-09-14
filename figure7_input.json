@@ -1,0 +1,50 @@
+{
+    "adjacency_dict": {
+        "a": ["b", "g", "h"],
+        "b": ["c", "g", "h"],
+        "c": ["d", "g", "i"],
+        "d": ["e", "f", "g", "j", "k", "l", "i"],
+        "e": ["f", "l"],
+        "f": ["g", "k", "l"],
+        "g": ["h", "i", "j", "k"],
+        "k": ["j"],
+        "h": [],
+        "i": [],
+        "j": [],
+        "l": []
+    },
+    "constraints": {
+        "spatial_constraints": [
+            {
+                "type": "surrounded_by",
+                "room": "h",
+                "surrounding_rooms": ["a", "b", "g"],
+                "description": "Room h should be enclosed within triangle formed by rooms a, b, g"
+            },
+            {
+                "type": "surrounded_by",
+                "room": "i",
+                "surrounding_rooms": ["c", "g", "d"],
+                "description": "Room i should be enclosed within triangle formed by rooms c, g, d"
+            },
+            {
+                "type": "surrounded_by",
+                "room": "j",
+                "surrounding_rooms": ["g", "d", "k"],
+                "description": "Room j should be enclosed within triangle formed by rooms g, d, k"
+            },
+            {
+                "type": "surrounded_by",
+                "room": "l",
+                "surrounding_rooms": ["d", "e", "f"],
+                "description": "Room l should be enclosed within triangle formed by rooms d, e, f"
+            },
+            {
+                "type": "surrounded_by",
+                "room": "k",
+                "surrounding_rooms": ["d", "f", "g"],
+                "description": "Room k should be enclosed within triangle formed by rooms d, f, g"
+            }
+        ]
+    }
+}

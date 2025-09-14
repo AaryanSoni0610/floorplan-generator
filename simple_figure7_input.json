@@ -1,0 +1,15 @@
+{
+  "edge_list": [
+    ["a", "b"], ["a", "g"], 
+    ["b", "g"], ["b", "c"],
+    ["c", "g"], ["c", "d"],
+    ["d", "g"], ["d", "f"], ["d", "e"],
+    ["e", "f"], 
+    ["f", "g"],
+    ["g", "k"], ["d", "k"], ["f", "k"]
+  ],
+  "constraints": {
+    "desired_shapes": ["L-SHAPED", "T-SHAPED", "F-SHAPED"],
+    "room_sizes": {}
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "rooms": [
+    "living_room",
+    "kitchen", 
+    "bedroom",
+    "bathroom",
+    "hallway",
+    "dining_room"
+  ],
+  "adjacencies": [
+    ["living_room", "kitchen"],
+    ["living_room", "hallway"],
+    ["living_room", "dining_room"],
+    ["kitchen", "hallway"],
+    ["kitchen", "dining_room"],
+    ["bedroom", "hallway"],
+    ["bathroom", "hallway"],
+    ["dining_room", "hallway"]
+  ],
+  "shape_requirements": {
+    "living_room": "L-shape",
+    "kitchen": "rectangular",
+    "dining_room": "T-shape",
+    "bedroom": "rectangular",
+    "bathroom": "rectangular",
+    "hallway": "any"
+  },
+  "dimension_constraints": {
+    "living_room": {
+      "min_width": 12.0,
+      "max_width": 20.0,
+      "min_height": 10.0,
+      "max_height": 18.0,
+      "min_area": 120.0,
+      "max_area": 360.0,
+      "aspect_ratio_min": 0.6,
+      "aspect_ratio_max": 1.8
+    },
+    "kitchen": {
+      "min_width": 8.0,
+      "max_width": 14.0,
+      "min_height": 8.0,
+      "max_height": 12.0,
+      "min_area": 64.0,
+      "max_area": 168.0
+    },
+    "dining_room": {
+      "min_width": 10.0,
+      "max_width": 16.0,
+      "min_height": 8.0,
+      "max_height": 14.0,
+      "min_area": 80.0,
+      "max_area": 224.0
+    },
+    "bedroom": {
+      "min_width": 10.0,
+      "max_width": 16.0,
+      "min_height": 8.0,
+      "max_height": 14.0,
+      "min_area": 80.0,
+      "max_area": 224.0
+    },
+    "bathroom": {
+      "min_width": 5.0,
+      "max_width": 8.0,
+      "min_height": 5.0,
+      "max_height": 10.0,
+      "min_area": 25.0,
+      "max_area": 80.0
+    },
+    "hallway": {
+      "min_width": 3.0,
+      "max_width": 6.0,
+      "min_height": 8.0,
+      "max_height": 20.0,
+      "min_area": 24.0,
+      "max_area": 120.0
+    }
+  },
+  "global_aspect_ratio_range": [0.5, 2.0],
+  "boundary_type": "rectangular",
+  "allow_multiple_solutions": true,
+  "max_solutions": 5
+}
